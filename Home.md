@@ -1,5 +1,5 @@
 <h1 align="center">
-  GitHub Pages Deploy Action :rocket:
+  GitHub Pages Deploy Action Frequently Asked Questions
 </h1>
 
 <p align="center">
