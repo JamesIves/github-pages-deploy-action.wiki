@@ -1,5 +1,5 @@
 <h1 align="center">
-  GitHub Pages Deploy Action Frequently Asked Questions
+  GitHub Pages Deploy Action FAQ & Wiki
 </h1>
 
 <p align="center">
