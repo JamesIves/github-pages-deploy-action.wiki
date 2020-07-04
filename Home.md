@@ -1,5 +1,13 @@
-# GitHub Pages Deploy Action Wiki and FAQ 🚀
+<h1 align="center">
+  GitHub Pages Deploy Action :rocket:
+</h1>
 
-You can find a list of frequently asked questions and how-to guides here to help you get your workflow working correctly.
+<p align="center">
+  <a href="https://github.com/marketplace/actions/deploy-to-github-pages">
+    <img width="150px" src="https://github.com/JamesIves/github-pages-deploy-action/raw/dev/assets/icon.png">
+  </a>
+</p>
 
-![Project Splash Image](https://repository-images.githubusercontent.com/173468816/6f487d00-6b87-11ea-81d1-a43450813a59)
+<p align="center">
+ You can find a list of frequently asked questions and how-to guides here to help you get your workflow working correctly.
+</p>
